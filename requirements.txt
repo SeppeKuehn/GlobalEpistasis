@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.9
+joblib>=1.4
+tqdm>=4.66
+jupyter
